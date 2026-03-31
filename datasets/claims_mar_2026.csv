@@ -1,0 +1,6 @@
+claim_id,member_id_masked,provider_type,procedure_code,diagnosis_group,billed_amount,approved_amount,claim_status,service_date,region
+CLM3001,MEM9201,Clinic,PROC115,General_Medicine,410.00,390.00,APPROVED,2026-03-03,West
+CLM3002,MEM9202,Hospital,PROC777,Oncology,4200.00,3800.00,APPROVED,2026-03-06,Northeast
+CLM3003,MEM9203,Imaging,PROC505,Radiology,1200.00,900.00,PARTIALLY_APPROVED,2026-03-12,Midwest
+CLM3004,MEM9204,Lab,PROC309,Pathology,205.60,205.60,APPROVED,2026-03-20,South
+CLM3005,MEM9205,Hospital,PROC888,Orthopedics,2750.00,0.00,DENIED,2026-03-22,West

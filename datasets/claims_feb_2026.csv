@@ -1,0 +1,6 @@
+claim_id,member_id_masked,provider_type,procedure_code,diagnosis_group,billed_amount,approved_amount,claim_status,service_date,region
+CLM2001,MEM9101,Hospital,PROC101,Cardiology,1500.00,1450.00,APPROVED,2026-02-02,South
+CLM2002,MEM9102,Clinic,PROC220,Dermatology,220.00,180.00,PARTIALLY_APPROVED,2026-02-04,West
+CLM2003,MEM9103,Imaging,PROC505,Radiology,980.75,900.00,APPROVED,2026-02-09,Northeast
+CLM2004,MEM9104,Hospital,PROC401,Neurology,3100.00,2500.00,APPROVED,2026-02-15,Midwest
+CLM2005,MEM9105,Lab,PROC309,Pathology,190.20,0.00,DENIED,2026-02-18,South

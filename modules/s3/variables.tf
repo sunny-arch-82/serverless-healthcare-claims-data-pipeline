@@ -1,0 +1,4 @@
+variable "project_name" { type = string }
+variable "environment" { type = string }
+variable "random_suffix" { type = string }
+variable "tags" { type = map(string) }
